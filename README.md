@@ -4,8 +4,8 @@
 
 ShopSphere is a complete online shopping application. Customers can browse and search products, save favourites, manage a cart, apply coupons, place orders and track them. Admins manage products, categories, coupons and orders from a dashboard.
 
-- **Live app:** `<add your Vercel link>`
-- **API:** `<add your Render link>`
+- **Live app:** (https://capstone-web-dev-ecom-website.vercel.app)
+- **API:** https://capstone-web-dev-ecom-website.onrender.com
 - **GitHub:** `<add your repo link>`
 
 ## ✨ Features
